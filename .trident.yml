@@ -1,0 +1,3 @@
+- echo "cloned and checked out, running steps now"
+- go version
+- echo "all done"
